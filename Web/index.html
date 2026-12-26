@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101312">
+  <meta name="description" content="Jianron Labs 工作室与研发项目介绍">
+  <title>Jianron Labs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Jianron Labs 首页"><img src="assets/jianron-logo.png" alt="Jianron Labs" onerror="this.onerror=null;this.src='assets/avatar-placeholder.svg'"></a>
+    <nav aria-label="主导航">
+      <a href="#products">产品</a>
+      <a href="#research">AI 产品线</a>
+      <a href="#team">团队</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <canvas class="hero-field" aria-hidden="true"></canvas>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-crosshair" aria-hidden="true"><span></span><span></span></div>
+      <p class="eyebrow">独立技术工作室 <span>·</span> 研发与工程</p>
+      <h1>Jianron Labs</h1>
+      <p class="hero-copy">关注主机安全、端口防护与机器学习系统的设计和研发。</p>
+      <a class="text-link" href="#products">查看研发项目 <span aria-hidden="true">↘</span></a>
+      <div class="hero-meta"><span>工作室介绍</span><span>内容待补充</span></div>
+    </section>
+
+    <section class="section-wrap section-block" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / 产品</p><h2>安全系统</h2></div>
+        <p class="section-note">当前研发方向与系统构成</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="card-top"><span class="product-index">01</span><span class="status status-plan">研发项目</span></div>
+          <h3>OpenHIPS</h3>
+          <p class="product-lead">面向极客的多模式防护系统</p>
+          <p class="product-copy">支持 HIPS 与 Endpoint 两种模式。目标用户是具备内核与安全基础的高级用户。规则由用户自定义，策略内容可检查与调整。</p>
+          <div class="mode-list">
+            <div><span>HIPS 模式</span><p>围绕主机上的异常操作，按规则主动拦截。</p></div>
+            <div><span>Endpoint 模式</span><p>围绕终端整体态势，组织采集、关联与响应。</p></div>
+          </div>
+          <a class="card-link" href="#model">查看相关产品架构 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="product-card">
+          <div class="card-top"><span class="product-index">02</span><span class="status status-dev">开发中</span></div>
+          <h3>综合防护系统</h3>
+          <p class="product-lead">HIPS、InPort 与机器学习能力的集成系统</p>
+          <p class="product-copy">采用多模块混合架构。系统规划包含主机入侵防护、端口防护与机器学习检测。</p>
+          <div class="capability-list" aria-label="系统模块">
+            <div><span>01</span><strong>HIPS</strong><small>主机入侵防护</small></div>
+            <div><span>02</span><strong>InPort</strong><small>端口防护</small></div>
+            <div><span>03</span><strong>ML</strong><small>机器学习检测</small></div>
+          </div>
+          <a class="card-link" href="#drivers">查看 8 驱动设计 <span aria-hidden="true">↘</span></a>
+        </article>
+      </div>
+      <div class="comparison-wrap">
+        <div class="subheading"><h3>安全产品关注点</h3><p>用于区分主机防护、检测与终端响应的职责范围。</p></div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th scope="col">类型</th><th scope="col">关注点</th><th scope="col">行为方式</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">AV</th><td>文件是否为已知恶意样本</td><td>特征匹配、查杀</td></tr>
+              <tr><th scope="row">HIDS</th><td>主机内部发生了什么</td><td>异常检测与告警，不阻断</td></tr>
+              <tr><th scope="row">HIPS</th><td>异常操作能否被执行</td><td>主动拦截，属主动防御</td></tr>
+              <tr><th scope="row">主机防火墙</th><td>哪些地址和端口可访问本机</td><td>五元组过滤</td></tr>
+              <tr><th scope="row">EDR / Endpoint</th><td>终端整体态势与响应</td><td>采集、关联、处置</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="drivers-block" id="drivers">
+        <div class="subheading"><h3>8 驱动设计</h3><p>驱动名称与职责待确认。</p></div>
+        <ol class="driver-grid">
+          <li><span>01</span><strong>Driver 1</strong><small>名称待定 / 职责待定</small></li>
+          <li><span>02</span><strong>Driver 2</strong><small>名称待定 / 职责待定</small></li>
+          <li><span>03</span><strong>Driver 3</strong><small>名称待定 / 职责待定</small></li>
+          <li><span>04</span><strong>Driver 4</strong><small>名称待定 / 职责待定</small></li>
+          <li><span>05</span><strong>Driver 5</strong><small>名称待定 / 职责待定</small></li>
+          <li><span>06</span><strong>Driver 6</strong><small>名称待定 / 职责待定</small></li>
+          <li><span>07</span><strong>Driver 7</strong><small>名称待定 / 职责待定</small></li>
+          <li><span>08</span><strong>Driver 8</strong><small>名称待定 / 职责待定</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="research">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / AI 产品线</p><h2>Jraw Models</h2></div>
+        <p class="section-note">模型系列</p>
+      </div>
+      <article class="model-card" id="model">
+        <div class="model-main"><p class="eyebrow">系列内模型 <span class="status status-dev">开发中</span></p><h3>超级蓝</h3><p>“超级蓝”为工作室自定义产品称谓。</p></div>
+        <div class="model-capabilities"><span class="mini-label">已具备能力</span><div><span>图片理解</span><span>雷霆大思考</span></div><p>“雷霆大思考”为工作室自定义能力称谓，指深度推理。</p></div>
+      </article>
+    </section>
+
+    <section class="section-wrap section-block" id="team">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 / 团队</p><h2>成员</h2></div>
+        <p class="section-note">三名成员</p>
+      </div>
+      <div class="team-grid">
+        <article class="member"><img src="assets/wubinhao.avif" alt="Wubinhao 头像" onerror="this.onerror=null;this.src='assets/avatar-placeholder.svg'"><div><h3>Wubinhao</h3><p>职责待补充</p></div></article>
+        <article class="member"><img src="assets/astrotherapist.png" alt="Astrotherapist 头像" onerror="this.onerror=null;this.src='assets/avatar-placeholder.svg'"><div><h3>Astrotherapist</h3><p>职责待补充</p></div></article>
+        <article class="member"><img src="assets/avatar-placeholder.svg" alt="NotName 头像占位图" onerror="this.onerror=null;this.src='assets/avatar-placeholder.svg'"><div><h3>NotName</h3><p>职责待补充</p><span class="member-note">头像链接已失效，等待替换</span></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="wordmark" href="#top" aria-label="Jianron Labs 首页"><img src="assets/jianron-logo.png" alt="Jianron Labs" onerror="this.onerror=null;this.src='assets/avatar-placeholder.svg'"></a>
+    <div class="footer-details"><span>联系方式：待补充</span><span>备案信息：待补充</span><span>© <span id="year">2026</span> Jianron Labs</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
